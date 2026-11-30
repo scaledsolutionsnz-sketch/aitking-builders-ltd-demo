@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Private Feedback — AKB Build</title>
+<title>Private Feedback | AKB Build</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
@@ -75,13 +75,13 @@ form textarea{resize:vertical;min-height:120px}
 
   <div class="rating-display" id="ratingDisplay">
     <span class="rating-stars-shown" id="starsDisplay">★★★☆☆</span>
-    <span>Your private rating — not posted publicly</span>
+    <span>Your private rating, not posted publicly</span>
   </div>
 
   <div id="formWrap">
     <form id="privateForm" action="https://api.staticforms.xyz/submit" method="post" onsubmit="handleSubmit(event)">
       <input type="hidden" name="apiKey" value="sf_768da8d33927e7f4f241d0a6">
-      <input type="hidden" name="subject" value="Private Feedback — AKB Build">
+      <input type="hidden" name="subject" value="Private Feedback: AKB Build">
       <input type="hidden" name="replyTo" value="@">
       <input type="hidden" name="rating" id="hiddenRating" value="">
       <input type="text" name="honeypot" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
@@ -108,7 +108,7 @@ form textarea{resize:vertical;min-height:120px}
   <div class="success" id="successMsg">
     <div class="success-icon">🙏</div>
     <h2>Thank you for your feedback</h2>
-    <p>Leo will review your message personally and be in touch if you've shared your email. We genuinely appreciate you taking the time — it helps us do better.</p>
+    <p>Leo will review your message personally and be in touch if you've shared your email. We genuinely appreciate you taking the time. It helps us do better.</p>
     <a href="index.html" class="back-btn">← Back to site</a>
   </div>
 </div>
